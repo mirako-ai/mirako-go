@@ -29,7 +29,7 @@ func main() {
 	prompt := "A friendly robot with a smiling face"
 
 	resp, err := c.GenerateAvatarAsync(ctx, api.GenerateAvatarAsyncJSONRequestBody{
-		Prompt: prompt,
+		Prompt: &prompt,
 	})
 	if err != nil {
 		log.Fatalf("Failed to generate avatar: %v", err)
